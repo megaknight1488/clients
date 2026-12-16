@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7b109c66-7b95-575b-a133-3ba7f94705f9">
   <producedTypes>
     <objectType typeId="1f84d875-11e9-5c71-b3ce-addbce28e11a" valueTypeId="bbd58e6a-47f1-578f-9e90-b7e70c427fbc"/>
@@ -19,7 +19,6 @@
   <dataLockControlMode>Managed</dataLockControlMode>
   <numberType>String</numberType>
   <numberLength>9</numberLength>
-  <numberAllowedLength>Fixed</numberAllowedLength>
   <checkUnique>true</checkUnique>
   <autonumbering>true</autonumbering>
   <defaultObjectForm>Document.ЗаявкаКлиента.Form.ФормаЗаявки</defaultObjectForm>
@@ -37,8 +36,8 @@
     </type>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
-    <fillValue xsi:type="core:UndefinedValue"/>
     <fillChecking>ShowError</fillChecking>
+    <fillValue xsi:type="core:UndefinedValue"/>
     <indexing>Index</indexing>
   </attributes>
   <attributes uuid="996f6de4-1d8a-509b-9552-6b5b6c540b6a">
@@ -55,8 +54,8 @@
     </type>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
-    <fillValue xsi:type="core:UndefinedValue"/>
     <fillChecking>ShowError</fillChecking>
+    <fillValue xsi:type="core:UndefinedValue"/>
   </attributes>
   <attributes uuid="5c8593de-7342-5736-819b-b56f80f63707">
     <name>Статус</name>
@@ -105,6 +104,24 @@
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
     <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="04144b05-f5ae-49e3-8845-0861b6437338">
+    <name>ПримечаниеОператора</name>
+    <synonym>
+      <key>ru</key>
+      <value>Примечание оператора</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>150</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
   </attributes>
   <forms uuid="10efbdba-c7c2-5f1c-ad9d-dea77abba3c4">
     <name>ФормаЗаявки</name>
