@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="33e928e6-714e-5e54-81ab-d587b75fc98e">
+  <producedTypes>
+    <objectType typeId="9e8356e7-e79f-5504-9ee3-bec003783c1f" valueTypeId="7fdc5c5f-1e64-595a-8d37-5858460450ad"/>
+    <refType typeId="fd9608da-72d7-5a3e-8a46-bf3d799faf0a" valueTypeId="3ea1fc4a-5c89-529a-b48b-438ab705ac19"/>
+    <selectionType typeId="48c11ee5-01f0-5500-be8f-1185810fec9a" valueTypeId="6d885d8c-838a-5b66-940e-5b2636e7c41c"/>
+    <listType typeId="233de1e1-7eb8-508b-90fc-21ba13abcff5" valueTypeId="8fbe43cd-b19d-5870-af1c-03390b96bcbb"/>
+    <managerType typeId="1f37758f-5963-5015-8a0f-68002a291eee" valueTypeId="b82305ed-ae92-5028-ad9d-0c85e742f71a"/>
+  </producedTypes>
+  <name>Клиенты</name>
+  <synonym>
+    <key>ru</key>
+    <value>Клиенты</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Клиенты.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.Клиенты.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>6</codeLength>
+  <descriptionLength>100</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="e715155f-c82a-5d14-8fc8-aa505e4e6344">
+    <name>Телефон</name>
+    <synonym>
+      <key>ru</key>
+      <value>Телефон</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>24</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="63d72fbc-0c58-5ff5-a47e-15e5547e6bdb">
+    <name>ЭлектроннаяПочта</name>
+    <synonym>
+      <key>ru</key>
+      <value>Электронная почта</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>100</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+</mdclass:Catalog>

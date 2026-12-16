@@ -1,0 +1,206 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<DataCompositionSchema xmlns="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <dataSource>
+    <name>Источник</name>
+    <dataSourceType>Local</dataSourceType>
+  </dataSource>
+  <dataSet xsi:type="DataSetQuery">
+    <name>Данные</name>
+    <field xsi:type="DataSetFieldField">
+      <dataPath>НомерЗаявки</dataPath>
+      <field>НомерЗаявки</field>
+      <title xsi:type="v8:LocalStringType">
+        <v8:item>
+          <v8:lang>ru</v8:lang>
+          <v8:content>Номер заявки</v8:content>
+        </v8:item>
+      </title>
+    </field>
+    <field xsi:type="DataSetFieldField">
+      <dataPath>ДатаСоздания</dataPath>
+      <field>ДатаСоздания</field>
+      <title xsi:type="v8:LocalStringType">
+        <v8:item>
+          <v8:lang>ru</v8:lang>
+          <v8:content>Дата заявки</v8:content>
+        </v8:item>
+      </title>
+    </field>
+    <field xsi:type="DataSetFieldField">
+      <dataPath>Версия</dataPath>
+      <field>Версия</field>
+      <title xsi:type="v8:LocalStringType">
+        <v8:item>
+          <v8:lang>ru</v8:lang>
+          <v8:content>Версия</v8:content>
+        </v8:item>
+      </title>
+    </field>
+    <field xsi:type="DataSetFieldField">
+      <dataPath>Момент</dataPath>
+      <field>Момент</field>
+      <title xsi:type="v8:LocalStringType">
+        <v8:item>
+          <v8:lang>ru</v8:lang>
+          <v8:content>Время события</v8:content>
+        </v8:item>
+      </title>
+    </field>
+    <field xsi:type="DataSetFieldField">
+      <dataPath>Событие</dataPath>
+      <field>Событие</field>
+      <title xsi:type="v8:LocalStringType">
+        <v8:item>
+          <v8:lang>ru</v8:lang>
+          <v8:content>Событие</v8:content>
+        </v8:item>
+      </title>
+    </field>
+    <field xsi:type="DataSetFieldField">
+      <dataPath>ИмяКлиента</dataPath>
+      <field>ИмяКлиента</field>
+      <title xsi:type="v8:LocalStringType">
+        <v8:item>
+          <v8:lang>ru</v8:lang>
+          <v8:content>Клиент</v8:content>
+        </v8:item>
+      </title>
+    </field>
+    <field xsi:type="DataSetFieldField">
+      <dataPath>Тема</dataPath>
+      <field>Тема</field>
+      <title xsi:type="v8:LocalStringType">
+        <v8:item>
+          <v8:lang>ru</v8:lang>
+          <v8:content>Тема</v8:content>
+        </v8:item>
+      </title>
+    </field>
+    <field xsi:type="DataSetFieldField">
+      <dataPath>ПрежнийСтатус</dataPath>
+      <field>ПрежнийСтатус</field>
+      <title xsi:type="v8:LocalStringType">
+        <v8:item>
+          <v8:lang>ru</v8:lang>
+          <v8:content>Прежний статус</v8:content>
+        </v8:item>
+      </title>
+    </field>
+    <field xsi:type="DataSetFieldField">
+      <dataPath>Статус</dataPath>
+      <field>Статус</field>
+      <title xsi:type="v8:LocalStringType">
+        <v8:item>
+          <v8:lang>ru</v8:lang>
+          <v8:content>Статус</v8:content>
+        </v8:item>
+      </title>
+    </field>
+    <field xsi:type="DataSetFieldField">
+      <dataPath>Сумма</dataPath>
+      <field>Сумма</field>
+      <title xsi:type="v8:LocalStringType">
+        <v8:item>
+          <v8:lang>ru</v8:lang>
+          <v8:content>Сумма, руб.</v8:content>
+        </v8:item>
+      </title>
+    </field>
+    <field xsi:type="DataSetFieldField">
+      <dataPath>Комментарий</dataPath>
+      <field>Комментарий</field>
+      <title xsi:type="v8:LocalStringType">
+        <v8:item>
+          <v8:lang>ru</v8:lang>
+          <v8:content>Комментарий</v8:content>
+        </v8:item>
+      </title>
+    </field>
+    <field xsi:type="DataSetFieldField">
+      <dataPath>КодЗаявки</dataPath>
+      <field>КодЗаявки</field>
+      <title xsi:type="v8:LocalStringType">
+        <v8:item>
+          <v8:lang>ru</v8:lang>
+          <v8:content>Идентификатор заявки</v8:content>
+        </v8:item>
+      </title>
+    </field>
+    <dataSource>Источник</dataSource>
+    <query>ВЫБРАТЬ
+    История.НомерЗаявки КАК НомерЗаявки,
+    История.ДатаСоздания КАК ДатаСоздания,
+    История.Версия КАК Версия,
+    История.Момент КАК Момент,
+    История.Событие КАК Событие,
+    История.ИмяКлиента КАК ИмяКлиента,
+    История.Тема КАК Тема,
+    История.ПрежнийСтатус КАК ПрежнийСтатус,
+    История.Статус КАК Статус,
+    История.Сумма КАК Сумма,
+    История.Комментарий КАК Комментарий,
+    История.КодЗаявки КАК КодЗаявки
+ИЗ
+    РегистрСведений.ИсторияЗаявок КАК История</query>
+  </dataSet>
+  <settingsVariant>
+    <dcsset:name>Основной</dcsset:name>
+    <dcsset:presentation xsi:type="v8:LocalStringType">
+      <v8:item>
+        <v8:lang>ru</v8:lang>
+        <v8:content>История изменений заявок</v8:content>
+      </v8:item>
+    </dcsset:presentation>
+    <dcsset:settings>
+      <dcsset:selection>
+        <dcsset:item xsi:type="dcsset:SelectedItemField">
+          <dcsset:field>НомерЗаявки</dcsset:field>
+        </dcsset:item>
+        <dcsset:item xsi:type="dcsset:SelectedItemField">
+          <dcsset:field>Версия</dcsset:field>
+        </dcsset:item>
+        <dcsset:item xsi:type="dcsset:SelectedItemField">
+          <dcsset:field>Момент</dcsset:field>
+        </dcsset:item>
+        <dcsset:item xsi:type="dcsset:SelectedItemField">
+          <dcsset:field>Событие</dcsset:field>
+        </dcsset:item>
+        <dcsset:item xsi:type="dcsset:SelectedItemField">
+          <dcsset:field>ИмяКлиента</dcsset:field>
+        </dcsset:item>
+        <dcsset:item xsi:type="dcsset:SelectedItemField">
+          <dcsset:field>ПрежнийСтатус</dcsset:field>
+        </dcsset:item>
+        <dcsset:item xsi:type="dcsset:SelectedItemField">
+          <dcsset:field>Статус</dcsset:field>
+        </dcsset:item>
+        <dcsset:item xsi:type="dcsset:SelectedItemField">
+          <dcsset:field>Сумма</dcsset:field>
+        </dcsset:item>
+      </dcsset:selection>
+      <dcsset:order>
+        <dcsset:item xsi:type="dcsset:OrderItemField">
+          <dcsset:field>НомерЗаявки</dcsset:field>
+          <dcsset:orderType>Asc</dcsset:orderType>
+        </dcsset:item>
+        <dcsset:item xsi:type="dcsset:OrderItemField">
+          <dcsset:field>Момент</dcsset:field>
+          <dcsset:orderType>Asc</dcsset:orderType>
+        </dcsset:item>
+        <dcsset:item xsi:type="dcsset:OrderItemField">
+          <dcsset:field>КодЗаявки</dcsset:field>
+          <dcsset:orderType>Asc</dcsset:orderType>
+        </dcsset:item>
+        <dcsset:item xsi:type="dcsset:OrderItemField">
+          <dcsset:field>Версия</dcsset:field>
+          <dcsset:orderType>Asc</dcsset:orderType>
+        </dcsset:item>
+      </dcsset:order>
+      <dcsset:item xsi:type="dcsset:StructureItemGroup">
+        <dcsset:selection>
+          <dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+        </dcsset:selection>
+      </dcsset:item>
+    </dcsset:settings>
+  </settingsVariant>
+</DataCompositionSchema>

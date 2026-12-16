@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<mdclass:Report xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c993a9e2-6500-5778-9358-e86890883693">
+  <producedTypes>
+    <objectType typeId="c787d84f-9417-5cc5-b2ab-95f460c348d2" valueTypeId="d8623bcd-17c0-5b37-971f-1365077ce31f"/>
+    <managerType typeId="fd869bca-95bb-5d9d-b1c8-571a2286e65f" valueTypeId="12725347-3ff5-50b1-a14d-37626886e4fb"/>
+  </producedTypes>
+  <name>СводкаПоСтатусам</name>
+  <synonym>
+    <key>ru</key>
+    <value>Сводка по статусам</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.СводкаПоСтатусам.Template.ОсновнаяСхема</mainDataCompositionSchema>
+  <templates uuid="00ba14f1-4045-5b6c-9c80-a74b6fbfd24d">
+    <name>ОсновнаяСхема</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сводка по статусам</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

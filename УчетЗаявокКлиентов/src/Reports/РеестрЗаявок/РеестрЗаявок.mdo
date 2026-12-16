@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<mdclass:Report xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="113d3a51-3243-560f-a569-1dc7eee81736">
+  <producedTypes>
+    <objectType typeId="7de6ce09-4e54-5f8b-82a7-9bb4c13f8435" valueTypeId="47daa12f-26d1-51f1-815c-41959114ba32"/>
+    <managerType typeId="ee7ffc60-81c5-57f1-8c3e-5fa8f2c6abd3" valueTypeId="e513c745-ea28-5c15-a08b-0bb08a1c8664"/>
+  </producedTypes>
+  <name>РеестрЗаявок</name>
+  <synonym>
+    <key>ru</key>
+    <value>Реестр заявок</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.РеестрЗаявок.Template.ОсновнаяСхема</mainDataCompositionSchema>
+  <templates uuid="06a7abfd-1860-5702-bb34-8463e725090e">
+    <name>ОсновнаяСхема</name>
+    <synonym>
+      <key>ru</key>
+      <value>Реестр заявок</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<mdclass:Subsystem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3000a22c-aa77-5c55-a0bd-29bfad84fbd1">
+  <name>РаботаСЗаявками</name>
+  <synonym>
+    <key>ru</key>
+    <value>Работа с заявками</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>Catalog.Клиенты</content>
+  <content>Document.ЗаявкаКлиента</content>
+</mdclass:Subsystem>

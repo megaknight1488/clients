@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<mdclass:Configuration xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="03572252-bc58-51e1-af5a-ca79c85210f8">
+  <name>УчетЗаявокКлиентов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Учёт заявок клиентов</value>
+  </synonym>
+  <containedObjects classId="9cd510cd-abfc-11d4-9434-004095e12fc7" objectId="826f4d89-d028-52ba-8ad0-8d7fe592b4d3"/>
+  <containedObjects classId="9fcd25a0-4822-11d4-9414-008048da11f9" objectId="1b275bac-ef92-5771-a928-11c467aba8dd"/>
+  <containedObjects classId="e3687481-0a87-462c-a166-9f34594f9bba" objectId="56cae36d-cafc-50d7-9d25-3354d52ca565"/>
+  <containedObjects classId="9de14907-ec23-4a07-96f0-85521cb6b53b" objectId="77511029-5f21-51a0-999b-182765f37ac1"/>
+  <containedObjects classId="51f2d5d8-ea4d-4064-8892-82951750031e" objectId="0efb3d48-6b68-5ef2-a19a-7896732e46d2"/>
+  <containedObjects classId="e68182ea-4237-4383-967f-90c1e3370bc7" objectId="ec480057-82e6-5e15-ac6f-c1c974533866"/>
+  <containedObjects classId="fb282519-d103-4dd3-bc12-cb271d631dfc" objectId="1a3d73d0-f52c-5217-862f-f8980c511e9c"/>
+  <defaultRunMode>ManagedApplication</defaultRunMode>
+  <usePurposes>PersonalComputer</usePurposes>
+  <scriptVariant>Russian</scriptVariant>
+  <vendor>Учебный проект</vendor>
+  <version>1.0.0</version>
+  <usedMobileApplicationFunctionalities>
+    <functionality>
+      <use>true</use>
+    </functionality>
+    <functionality>
+      <functionality>OSBackup</functionality>
+      <use>true</use>
+    </functionality>
+  </usedMobileApplicationFunctionalities>
+  <clientApplicationWindowsOpenVariant>OpenDataInDialogs</clientApplicationWindowsOpenVariant>
+  <defaultLanguage>Language.Русский</defaultLanguage>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <objectAutonumerationMode>NotAutoFree</objectAutonumerationMode>
+  <modalityUseMode>DontUse</modalityUseMode>
+  <synchronousPlatformExtensionAndAddInCallUseMode>DontUse</synchronousPlatformExtensionAndAddInCallUseMode>
+  <compatibilityMode>8.3.24</compatibilityMode>
+  <languages uuid="cde38f83-3e43-5de9-a48e-97269fb1091e">
+    <name>Русский</name>
+    <synonym>
+      <key>ru</key>
+      <value>Русский</value>
+    </synonym>
+    <languageCode>ru</languageCode>
+  </languages>
+  <subsystems>Subsystem.РаботаСЗаявками</subsystems>
+  <subsystems>Subsystem.Отчеты</subsystems>
+  <commonModules>CommonModule.ДемонстрационныеДанныеВызовСервера</commonModules>
+  <catalogs>Catalog.Клиенты</catalogs>
+  <documents>Document.ЗаявкаКлиента</documents>
+  <enums>Enum.СтатусыЗаявок</enums>
+  <reports>Report.РеестрЗаявок</reports>
+  <reports>Report.СводкаПоСтатусам</reports>
+  <reports>Report.ИсторияИзмененийЗаявок</reports>
+  <informationRegisters>InformationRegister.ИсторияЗаявок</informationRegisters>
+</mdclass:Configuration>

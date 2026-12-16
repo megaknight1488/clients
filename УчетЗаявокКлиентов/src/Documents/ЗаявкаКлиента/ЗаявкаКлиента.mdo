@@ -1,0 +1,125 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7b109c66-7b95-575b-a133-3ba7f94705f9">
+  <producedTypes>
+    <objectType typeId="1f84d875-11e9-5c71-b3ce-addbce28e11a" valueTypeId="bbd58e6a-47f1-578f-9e90-b7e70c427fbc"/>
+    <refType typeId="f03004f9-cb01-5918-a04c-dc701f46f8c3" valueTypeId="121a5b24-4e72-57bd-862a-7493fd81bacc"/>
+    <selectionType typeId="750083d0-d3fb-56d1-9e86-9950a3dc059a" valueTypeId="94d9a06b-91a3-5cc7-abce-635b48f64979"/>
+    <listType typeId="16518682-50b0-5768-ba40-ae91cd155960" valueTypeId="21336063-f0f0-5987-adb5-09d1b3daed47"/>
+    <managerType typeId="4e0d39cb-9505-5206-a3fe-819e24890825" valueTypeId="1c1c0db6-b3ff-50f5-be70-5e98490e354e"/>
+  </producedTypes>
+  <name>ЗаявкаКлиента</name>
+  <synonym>
+    <key>ru</key>
+    <value>Заявки клиентов</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.ЗаявкаКлиента.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Fixed</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultObjectForm>Document.ЗаявкаКлиента.Form.ФормаЗаявки</defaultObjectForm>
+  <defaultListForm>Document.ЗаявкаКлиента.Form.ФормаСписка</defaultListForm>
+  <posting>Deny</posting>
+  <realTimePosting>Deny</realTimePosting>
+  <attributes uuid="2659ddd5-6d62-5b17-a8cc-b11c99247a0c">
+    <name>Клиент</name>
+    <synonym>
+      <key>ru</key>
+      <value>Клиент</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Клиенты</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <indexing>Index</indexing>
+  </attributes>
+  <attributes uuid="996f6de4-1d8a-509b-9552-6b5b6c540b6a">
+    <name>Тема</name>
+    <synonym>
+      <key>ru</key>
+      <value>Тема заявки</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>120</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+  </attributes>
+  <attributes uuid="5c8593de-7342-5736-819b-b56f80f63707">
+    <name>Статус</name>
+    <synonym>
+      <key>ru</key>
+      <value>Статус</value>
+    </synonym>
+    <type>
+      <types>EnumRef.СтатусыЗаявок</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <indexing>Index</indexing>
+  </attributes>
+  <attributes uuid="7cd5b640-6859-57b6-9c2a-3cb9895482c9">
+    <name>Сумма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сумма, руб.</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="4bcef8e3-4fae-5db0-b0f2-5ee4b9b4a0bb">
+    <name>Комментарий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Комментарий</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>250</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <forms uuid="10efbdba-c7c2-5f1c-ad9d-dea77abba3c4">
+    <name>ФормаЗаявки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Заявка клиента</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+  </forms>
+  <forms uuid="3e1d0a7f-85d5-5048-be3f-0278dac23c1f">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Заявки клиентов</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+  </forms>
+</mdclass:Document>
